@@ -19,7 +19,7 @@ nav_order: 2
 |Semester         | Course       | Course Title                          |
 |:----------------|:-------------|:--------------------------------------|
 |2026 Fall        |  COMM343     |  Technology-Mediated Communication |
-|2025 Fall-2026 Fall      |  COMM356     |  Critical Practice in Social Media  |
+|2025 Fall–2026 Fall      |  COMM356     |  Critical Practice in Social Media  |
 |2026 Spring      |  COMM717     |  Artificial Intelligence and Communication |
 |2025 Fall        |  COMM605     |  Social Media Analytics and Research |  
 {: .tablelines}
